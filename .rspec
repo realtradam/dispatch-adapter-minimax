@@ -1,3 +1,5 @@
 --format documentation
 --color
 --require spec_helper
+--format documentation
+--out rspec_last_run.log

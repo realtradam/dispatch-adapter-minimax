@@ -2,8 +2,8 @@
 
 module Dispatch
   module Adapter
-    module Claude
-      VERSION = "0.1.0"
+    class ClaudeVersion
+      VERSION = "0.2.0"
     end
   end
 end

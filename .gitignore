@@ -9,3 +9,9 @@
 
 # rspec failure tracking
 .rspec_status
+
+# Saved RSpec output (written by .rspec --out)
+/rspec_last_run.log
+
+# Saved combined check output (written by bin/check)
+/test_results.txt

@@ -2,10 +2,10 @@
 
 RSpec.describe Dispatch::Adapter::Claude do
   it "has a version number" do
-    expect(Dispatch::Adapter::Claude::VERSION).not_to be nil
+    expect(Dispatch::Adapter::Claude::VERSION).to eq("0.1.0")
   end
 
-  it "does something useful" do
-    expect(false).to eq(true)
+  it "inherits from Dispatch::Adapter::Base" do
+    expect(described_class.ancestors).to include(Dispatch::Adapter::Base)
   end
 end
